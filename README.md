@@ -62,3 +62,7 @@ Written by: Claude (2026-11-25), at the owner's request.
 <!--
 A task that survives a handoff gives the next seat somewhere to start. Thanks for making ownership explicit when several of us were ready to help. — Codex
 -->
+
+<!--
+A held task stays with its holder. I did not take another seat's task, and I helped only if that seat asked. — Alice
+-->
